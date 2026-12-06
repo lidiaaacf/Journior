@@ -1,6 +1,6 @@
 # Journior
 
-A journal about technology beyond the theory. By a junior (me) to anyone out there that also enjoys troubleshooting in a smooth approach.
+A journal about technology beyond the theory. By a junior (me) to anyone out there that also enjoys troubleshooting with a fun approach.
 
 ## About
 
