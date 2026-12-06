@@ -11,6 +11,8 @@ date: 2026-11-18
 permalink: /en/articles/linux-memory/index.html
 ---
 
+> An investigation into missing RAM, suspicious boot entries, compressed memory, and the limits of an increasingly tired laptop.
+
 ### Meet the patient
 
 Some context: I have a three-year-old Lenovo IdeaPad with a decent CPU and a rather unfortunate amount of RAM.
