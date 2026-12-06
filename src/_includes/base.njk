@@ -21,7 +21,7 @@
         <nav><a href="/{{ lang }}/">{{ 'Home' if lang == 'en' else 'Início' }}</a><a href="/{{ lang }}/#articles">{{ 'Articles' if lang == 'en' else 'Artigos' }}</a><a href="/{{ lang }}/#topics">{{ 'Topics' if lang == 'en' else 'Assuntos' }}</a><a href="/{{ lang }}/#about">{{ 'About' if lang == 'en' else 'Sobre' }}</a></nav>
         <div class="side-heading">{{ 'Topics' if lang == 'en' else 'Assuntos' }}</div>
         <div class="topic-list"><span>Linux</span><span>{{ 'Networking' if lang == 'en' else 'Redes' }}</span><span>Security</span><span>Automation</span></div>
-        <p class="small muted">{{ 'Made for curiosity, not algorithms.' if lang == 'en' else 'Feito para a curiosidade, não para algoritmos.' }}</p>
+        <p class="small muted">{{ 'Made for fun, not algorithms.' if lang == 'en' else 'Feito para me divertir, não para algoritmos.' }}</p>
       </aside>
       <main id="content">{{ content | safe }}</main>
     </div>
