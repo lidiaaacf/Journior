@@ -26,7 +26,7 @@ I purchased a **Crucial Basics CB8GS3200**, an 8 GB DDR4-3200 SODIMM module.
 On paper, everything looked right:
 
 | Specification | New memory module |
-| --- | --- |
+| :--- | :--- |
 | Manufacturer | Crucial (Micron) |
 | Model | CB8GS3200 |
 | Capacity | 8 GB |
@@ -177,7 +177,7 @@ Instead, the system returned to normal operation. The strongest remaining suspec
 Here's a summary of what happened:
 
 | Configuration | RAM recognized | Observed behavior |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | Original 4 GB SODIMM + 4 GB soldered | 8 GiB | Stable |
 | New 8 GB SODIMM + 4 GB soldered | 12 GiB | Repeated freezes and crashes |
 | Original 4 GB SODIMM + 4 GB soldered (again) | 8 GiB | Stable |

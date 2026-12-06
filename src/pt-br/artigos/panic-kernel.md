@@ -26,7 +26,7 @@ Comprei um **Crucial Basics CB8GS3200**, um módulo SODIMM DDR4-3200 de 8 GB.
 No papel, tudo parecia certo:
 
 | Especificação | Novo módulo de memória |
-| --- | --- |
+| :--- | :--- |
 | Fabricante | Crucial (Micron) |
 | Modelo | CB8GS3200 |
 | Capacidade | 8 GB |
@@ -230,7 +230,7 @@ Curiosidade: enquanto escrevia este artigo, fui conferir o módulo que comprei n
 
 O preço passou de R$459,99 para R$752,40. Em 13 dias.
 
-Que época maravilhosa para estar vivo, pessoal.
+Que época maravilhosa pra estar viva galera.
 
 ![Anúncio de memória RAM na Amazon mostrando o aumento de preço de R$459,99 para R$752,40 em 13 dias, transmitindo a frustração com o aumento expressivo](/assets/imgs/panic-kernel-3.png)
 
