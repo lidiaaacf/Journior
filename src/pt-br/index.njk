@@ -1,0 +1,13 @@
+---
+layout: base.njk
+lang: pt-br
+title: Início
+translationUrl: /en/
+permalink: /pt-br/index.html
+---
+<section class="intro"><p class="eyebrow">ARQUIVO PESSOAL DE CONHECIMENTO / DESDE 2026</p><h1>Boas-vindas ao meu cantinho na internet.</h1><p>Aqui documento o que aprendo sobre Linux, cibersegurança e automação: as perguntas, os experimentos, o que deu errado e aquilo que finalmente fez sentido.</p><p>Pense neste espaço como um caderno técnico acolhedor. As informações são sérias; as piadas ocasionais, nem tanto.</p></section>
+<section id="articles"><div class="section-title"><h2>Artigos recentes</h2><span>{{ collections.articlesPt.length }} {{ 'artigo' if collections.articlesPt.length == 1 else 'artigos' }}</span></div>
+{% for post in collections.articlesPt %}<article class="entry"><div class="entry-date">{{ post.date | dateReadable('pt-br') }}</div><div><h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3><p>{{ post.data.summary }}</p><div class="meta">{{ post.data.category }} · {{ post.data.status or 'Nota de estudo' }}</div></div></article>{% endfor %}
+</section>
+<section id="topics"><h2>Assuntos</h2><p>Linux · Redes · Cibersegurança · Automação · Pequenos experimentos em hardware antigo.</p></section>
+<section id="about"><h2>Sobre o arquivo</h2><p>Estou aprendendo em público, um problema de cada vez. Quero entender como os sistemas funcionam, não apenas seguir tutoriais até aparecer uma tela verde.</p><p class="muted">Substitua este parágrafo pela sua apresentação, link do GitHub e contato.</p></section>

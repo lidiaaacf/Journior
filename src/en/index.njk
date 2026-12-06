@@ -1,0 +1,13 @@
+---
+layout: base.njk
+lang: en
+title: Home
+translationUrl: /pt-br/
+permalink: /en/index.html
+---
+<section class="intro"><p class="eyebrow">PERSONAL KNOWLEDGE ARCHIVE / EST. 2026</p><h1>Welcome to my little corner of the internet.</h1><p>This is where I document what I learn about Linux, cybersecurity, and automation: the questions, the experiments, the things that broke, and what finally made sense.</p><p>Think of it as a friendly technical notebook. The information is serious; the occasional joke is not.</p></section>
+<section id="articles"><div class="section-title"><h2>Recent articles</h2><span>{{ collections.articlesEn.length }} {{ 'entry' if collections.articlesEn.length == 1 else 'entries' }}</span></div>
+{% for post in collections.articlesEn %}<article class="entry"><div class="entry-date">{{ post.date | dateReadable('en') }}</div><div><h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3><p>{{ post.data.summary }}</p><div class="meta">{{ post.data.category }} · {{ post.data.status or 'Field note' }}</div></div></article>{% endfor %}
+</section>
+<section id="topics"><h2>Topics</h2><p>Linux · Networking · Cybersecurity · Automation · Small experiments on old hardware.</p></section>
+<section id="about"><h2>About this archive</h2><p>I'm learning in public, one small problem at a time. I care about understanding how systems work, not just following tutorials until the screen turns green.</p><p class="muted">Replace this paragraph with your own introduction, GitHub link, and contact information.</p></section>

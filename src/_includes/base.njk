@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{ lang or 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="{{ description or site.description }}">
+  <title>{{ title }} · {{ site.title }}</title>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||''}catch(e){}</script>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <div class="site">
+    <header class="header">
+      <div class="identity"><a class="logo" href="/{{ lang }}/">{{ site.title }}<span class="cursor" aria-hidden="true">_</span></a><p>{{ 'A small personal archive of experiments, mistakes and discoveries.' if lang == 'en' else 'Um pequeno arquivo pessoal de experimentos, erros e descobertas.' }}</p></div>
+      <div class="switches"><a class="language" href="{{ translationUrl or ('/pt-br/' if lang == 'en' else '/en/') }}" lang="{{ 'pt-BR' if lang == 'en' else 'en' }}">{{ 'PT-BR' if lang == 'en' else 'EN' }}</a><button id="theme-toggle" type="button" aria-label="Toggle color theme">◐ <span>{{ 'Theme' if lang == 'en' else 'Tema' }}</span></button></div>
+    </header>
+    <div class="columns">
+      <aside class="sidebar" aria-label="Site navigation">
+        <div class="side-heading">{{ 'Navigation' if lang == 'en' else 'Navegação' }}</div>
+        <nav><a href="/{{ lang }}/">{{ 'Home' if lang == 'en' else 'Início' }}</a><a href="/{{ lang }}/#articles">{{ 'Articles' if lang == 'en' else 'Artigos' }}</a><a href="/{{ lang }}/#topics">{{ 'Topics' if lang == 'en' else 'Assuntos' }}</a><a href="/{{ lang }}/#about">{{ 'About' if lang == 'en' else 'Sobre' }}</a></nav>
+        <div class="side-heading">{{ 'Topics' if lang == 'en' else 'Assuntos' }}</div>
+        <div class="topic-list"><span>Linux</span><span>{{ 'Networking' if lang == 'en' else 'Redes' }}</span><span>Security</span><span>Automation</span></div>
+        <p class="small muted">{{ 'Made for curiosity, not algorithms.' if lang == 'en' else 'Feito para a curiosidade, não para algoritmos.' }}</p>
+      </aside>
+      <main id="content">{{ content | safe }}</main>
+    </div>
+    <footer><span>© {{ site.author }} · {{ 'Built with simple tools and curiosity.' if lang == 'en' else 'Feito com ferramentas simples e curiosidade.' }}</span><a href="#content">↑ {{ 'Back to top' if lang == 'en' else 'Voltar ao topo' }}</a></footer>
+  </div>
+  <script src="/assets/site.js" defer></script>
+</body>
+</html>

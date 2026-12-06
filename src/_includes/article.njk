@@ -1,0 +1,10 @@
+---
+layout: base.njk
+---
+<article class="article">
+  <p class="eyebrow"><a href="/{{ lang }}/">← {{ 'All notes' if lang == 'en' else 'Todas as notas' }}</a> / {{ category }}</p>
+  <h1>{{ title }}</h1>
+  <p class="article-meta"><time datetime="{{ date | dateReadable(lang) }}">{{ date | dateReadable(lang) }}</time> · {{ category }} · {{ 'Updated as I learn' if lang == 'en' else 'Atualizado conforme aprendo' }}</p>
+  <div class="article-body">{{ content | safe }}</div>
+  <div class="article-bottom"><a href="/{{ lang }}/">← {{ 'Return to archive' if lang == 'en' else 'Voltar ao arquivo' }}</a></div>
+</article>
